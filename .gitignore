@@ -1,0 +1,23 @@
+# Gradle
+.gradle/
+build/
+out/
+
+# Local Maven cache (not needed for source repo)
+local-maven/
+
+# Extracted files
+tmp-extract/
+net/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Fabric Loom cache
+.loom-cache/
