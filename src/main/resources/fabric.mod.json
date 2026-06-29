@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "toolleveling",
+  "version": "${version}",
+  "name": "Tool Leveling",
+  "description": "Tools gain XP as you use them, leveling up for better speed and durability!",
+  "authors": ["You"],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/toolleveling/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.toolleveling.ToolLevelingMod"],
+    "client": ["com.toolleveling.ToolLevelingClient"]
+  },
+  "mixins": ["toolleveling.mixins.json", "toolleveling.client.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "*",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "required": true,
+  "package": "com.toolleveling.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "MiningXpMixin",
+    "AttackXpMixin",
+    "ShearsXpMixin",
+    "ShearsLeavesXpMixin",
+    "FishingRodXpMixin",
+    "BrushXpMixin",
+    "MiningSpeedMixin",
+    "DurabilityMixin",
+    "EnchantGlintMixin",
+    "RainbowNameMixin",
+    "HasteTickMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
